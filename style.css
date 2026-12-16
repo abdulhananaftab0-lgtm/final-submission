@@ -1,0 +1,156 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f8fb;
+    color: #333;
+}
+
+
+
+header {
+    background-color: #176b87;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+
+
+.home {
+    background-color: #dceef5;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.home h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.home p {
+    margin-bottom: 20px;
+}
+
+.btn {
+    background-color: #176b87;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+
+
+section {
+    padding: 45px 20px;
+    text-align: center;
+}
+
+h2 {
+    color: #176b87;
+    margin-bottom: 25px;
+}
+
+
+
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    width: 240px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px #ccc;
+}
+
+.card h3 {
+    color: #176b87;
+    margin-bottom: 12px;
+}
+
+.card p {
+    margin: 8px 0;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 12px;
+}
+
+
+table {
+    width: 90%;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 14px;
+}
+
+th {
+    background-color: #176b87;
+    color: white;
+}
+
+
+
+form {
+    max-width: 400px;
+    margin: auto;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 9px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #176b87;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#message {
+    color: green;
+    margin-top: 15px;
+}
+
+
+
+footer {
+    background-color: #176b87;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 8px;
+}
