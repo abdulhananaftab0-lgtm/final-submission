@@ -16,3 +16,7 @@ function contactHospital() {
 <button type="button" onclick="submitAppointment()">
     Submit Appointment
 </button>
+
+function emergencyMessage() {
+    alert("For medical emergencies, please visit our hospital immediately.");
+}
